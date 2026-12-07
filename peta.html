@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="icon/trotoar.svg" />
+    <title>Peta Walkability – WebGIS Walkability Pekanbaru</title>
+  </head>
+  <body class="page-peta">
+    <nav class="topbar">
+      <a class="brand" href="index.html">WebGIS Walkability Pekanbaru</a>
+      <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="peta.html" class="aktif">Peta</a>
+      </div>
+      <button id="tombol-panel" class="tombol-panel" type="button">Filter &amp; Legenda</button>
+    </nav>
+
+    <main class="peta-wrap">
+      <aside id="panel" class="panel">
+        <section>
+          <h2>Layer Data</h2>
+          <label class="cek"><input type="checkbox" data-layer="titik" checked /> Titik fasilitas <span class="jml" id="jml-titik">0</span></label>
+          <label class="cek"><input type="checkbox" data-layer="jalur" checked /> Jalur pedestrian <span class="jml" id="jml-jalur">0</span></label>
+          <label class="cek"><input type="checkbox" data-layer="kawasan" checked /> Batas kawasan pedestrian <span class="jml" id="jml-kawasan">0</span></label>
+          <label class="cek"><input type="checkbox" data-layer="wi" checked /> Walkability index <span class="jml" id="jml-wi">0</span></label>
+        </section>
+
+        <section>
+          <h2>Kategori Fasilitas</h2>
+          <div id="daftar-kategori"></div>
+        </section>
+
+        <section>
+          <h2>Kondisi Fasilitas</h2>
+          <select id="pilih-kondisi" class="pilih">
+            <option value="semua">Semua kondisi</option>
+            <option value="Baik">Baik</option>
+            <option value="Cukup">Cukup</option>
+            <option value="Buruk">Buruk (pudar / rusak)</option>
+          </select>
+        </section>
+
+        <section>
+          <h2>Kelas Walkability</h2>
+          <select id="pilih-kelas" class="pilih">
+            <option value="semua">Semua kelas</option>
+            <option value="Tinggi">Tinggi (&gt; 70)</option>
+            <option value="Sedang">Sedang (50 – 70)</option>
+            <option value="Rendah">Rendah (&lt; 50)</option>
+          </select>
+        </section>
+
+        <section>
+          <h2>Kawasan</h2>
+          <select id="pilih-kawasan" class="pilih">
+            <option value="semua">Semua kawasan</option>
+          </select>
+        </section>
+
+        <section>
+          <h2>Hasil Filter</h2>
+          <div id="hasil-filter" aria-live="polite"></div>
+        </section>
+
+        <details id="legenda" class="lipat">
+          <summary><h2>Legenda</h2></summary>
+          <div id="legenda-kategori" class="legenda"></div>
+          <div class="legenda">
+            <div class="lg"><span class="sw" style="background:#1a985066;border-color:#1a9850"></span>Tinggi (&gt; 70)</div>
+            <div class="lg"><span class="sw" style="background:#f39c1266;border-color:#f39c12"></span>Sedang (50 – 70)</div>
+            <div class="lg"><span class="sw" style="background:#d7302766;border-color:#d73027"></span>Rendah (&lt; 50)</div>
+            <div class="lg"><span class="garis"></span>Jalur pedestrian (warna sesuai kelas)</div>
+            <div class="lg"><span class="sw putus"></span>Batas kawasan pedestrian</div>
+            <div class="lg"><span class="titik-buruk"></span>Fasilitas kondisi buruk</div>
+          </div>
+        </details>
+      </aside>
+
+      <div id="map" class="map"></div>
+
+      <aside id="detail" class="panel-detail" hidden>
+        <a href="#" id="tutup-detail" class="tutup-detail" aria-label="Tutup detail"></a>
+        <div id="detail-isi"></div>
+      </aside>
+    </main>
+
+    <div id="popup" class="ol-popup">
+      <a href="#" id="popup-closer" class="ol-popup-closer" aria-label="Tutup"></a>
+      <div id="popup-content"></div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

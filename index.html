@@ -1,50 +1,108 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="https://openlayers.org/favicon.ico" />
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>OpenLayers</title>
+    <link rel="icon" type="image/svg+xml" href="icon/trotoar.svg" />
+    <title>WebGIS Walkability Pekanbaru</title>
   </head>
-  <body>
+  <body class="page-home">
+    <nav class="topbar">
+      <a class="brand" href="index.html">WebGIS Walkability Pekanbaru</a>
+      <div class="menu">
+        <a href="index.html" class="aktif">Home</a>
+        <a href="peta.html">Peta</a>
+      </div>
+    </nav>
 
-    <!-- Map Pemetaan Data Banjir -->
-    <div id="map" class="map"></div>
+    <header class="hero">
+      <div class="hero-teks">
+        <p class="label-kecil">Proyek Sistem Informasi Geografis · Politeknik Caltex Riau</p>
+        <h1>Pemetaan Walkability dan Keselamatan Pejalan Kaki di Kota Pekanbaru</h1>
+        <p>
+          WebGIS ini menampilkan hasil survei fasilitas pejalan kaki, yaitu zebra cross, trotoar, halte,
+          dan jembatan penyeberangan orang, pada lima kawasan di Kota Pekanbaru. Setiap kawasan dinilai
+          menggunakan <em>walkability index</em> sehingga terlihat kawasan mana yang nyaman untuk berjalan
+          kaki dan kawasan mana yang masih perlu perbaikan.
+        </p>
+        <div class="tombol-grup">
+          <a class="tombol utama" href="peta.html">Buka Peta →</a>
+          <a class="tombol" href="#cara">Cara Membaca Peta</a>
+        </div>
+      </div>
+      <div class="hero-foto">
+        <img src="foto/p18-trotoar-kejaksaan-tinggi-riau.jpg" alt="Trotoar dengan ubin pemandu di Jl. Jenderal Sudirman" />
+        <img src="foto/p10-jembatan-penyebrangan-rameyana.jpg" alt="Jembatan penyeberangan orang di Jl. Jenderal Sudirman" />
+        <img src="foto/p03-zc-kemensos.jpg" alt="Zebra cross depan Kemensos" />
+      </div>
+    </header>
 
-    <!-- Start Fitur Pop Up -->
-    <div id="popup" class="ol-popup">
-      <a href="#" id="popup-closer" class="ol-popup-closer"></a>
-      <div id="popup-content"></div>
-    </div>
+    <section class="isi">
+      <div class="statistik" id="statistik">
+        <div class="stat"><b id="st-titik">–</b><span>titik fasilitas pejalan kaki</span></div>
+        <div class="stat"><b id="st-jalur">–</b><span>jalur pedestrian</span></div>
+        <div class="stat"><b id="st-kawasan">–</b><span>kawasan pedestrian</span></div>
+        <div class="stat"><b id="st-foto">–</b><span>foto survei</span></div>
+      </div>
+    </section>
 
-    <!-- Container untuk checkbox -->
-    <div class="overlay-container">
-        <label>
-          <input type="checkbox" id="polygon" checked>
-          Polygon Prov Riau
-        </label>
-        <label>
-          <input type="checkbox" id="point" checked>
-          Titik Persebaran Banjir
-        </label>
-        <label>
-          <input type="checkbox" id="survey" checked>
-          Titik Survei Walkability
-        </label>
-      <label>
-        <br>
-        <h5>Info:</h5>
-        <div id="info">&nbsp;</div>
-      </label>
-    </div>
+    <section class="isi">
+      <h2>Data yang Ditampilkan</h2>
+      <div class="kartu-grup">
+        <div class="kartu"><h3>Titik fasilitas <small>point</small></h3>
+          <p>Lokasi zebra cross, trotoar, halte, dan jembatan penyeberangan hasil survei lapangan dengan Avenza Maps, lengkap dengan foto.</p>
+          <div id="rincian-kategori" class="rincian"></div>
+          <p class="sub-kecil">Kondisi dari foto survei:</p>
+          <div id="rincian-kondisi" class="rincian"></div></div>
+        <div class="kartu"><h3>Jalur pedestrian <small>polyline</small></h3>
+          <p>Ruas jalan yang trotoar dan penyeberangannya disurvei pada setiap kawasan. Warna garis mengikuti kelas walkability kawasannya.</p></div>
+        <div class="kartu"><h3>Kawasan pedestrian <small>polygon</small></h3>
+          <p>Koridor 20 m di kiri dan kanan jalur yang menjadi satuan penilaian dan tempat menghitung jumlah fasilitas.</p></div>
+        <div class="kartu"><h3>Walkability index <small>hasil analisis</small></h3>
+          <p>Nilai 20–100 dari sembilan parameter Global Walkability Index berbobot, dikelompokkan menjadi rendah, sedang, dan tinggi.</p></div>
+      </div>
+    </section>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+    <section class="isi">
+      <h2>Ringkasan Walkability Index</h2>
+      <div class="tabel-wrap">
+        <table class="tabel-wi" id="tabel-wi">
+          <thead><tr><th>Kode</th><th>Kawasan</th><th>Fasilitas</th><th>Kondisi buruk</th><th>Nilai WI</th><th>Kelas</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="catatan">Skor parameter masih berupa draf dari foto survei dan akan diperbarui setelah penilaian lapangan.</p>
+    </section>
 
-    <script type="module" src="./main.js"></script>
+    <section class="isi" id="cara">
+      <h2>Cara Membaca Peta</h2>
+      <ol class="langkah">
+        <li>Tekan <b>Buka Peta</b>. Peta akan langsung diperbesar ke lokasi survei.</li>
+        <li>Gunakan <b>checkbox</b> di panel kiri untuk menampilkan atau menyembunyikan layer dan kategori fasilitas.</li>
+        <li>Pilih kelas pada <b>list box</b> Kelas Walkability untuk melihat kawasan rendah, sedang, atau tinggi saja.</li>
+        <li>Pilih kondisi pada list box Kondisi Fasilitas untuk melihat fasilitas yang baik, cukup, atau buruk (marka pudar, trotoar rusak). Titik berkondisi buruk ditandai bulatan merah.</li>
+        <li>Klik titik, jalur, atau kawasan untuk melihat informasi, nilai walkability, dan foto survei.</li>
+      </ol>
+      <div class="legenda-home">
+        <span><i style="background:#1a9850"></i>Tinggi &gt; 70</span>
+        <span><i style="background:#f39c12"></i>Sedang 50 – 70</span>
+        <span><i style="background:#d73027"></i>Rendah &lt; 50</span>
+      </div>
+    </section>
+
+    <section class="isi">
+      <h2>Tim Pengembang</h2>
+      <div class="tim">
+        <div class="anggota"><span class="inisial">MA</span><b>M. Arief</b><small>2455301093</small></div>
+        <div class="anggota"><span class="inisial">MA</span><b>Marwanto Asnan</b><small>2455301105</small></div>
+        <div class="anggota"><span class="inisial">ML</span><b>M. Luthfi Alfarizi</b><small>2455301099</small></div>
+        <div class="anggota"><span class="inisial">SH</span><b>Sabri Habibi</b><small>2455301171</small></div>
+      </div>
+    </section>
+
+    <footer>Proyek Sistem Informasi Geografis · Teknik Informatika · Politeknik Caltex Riau · 2026<br />
+      Peta dasar © OpenStreetMap contributors</footer>
+
+    <script type="module" src="./home.js"></script>
   </body>
 </html>

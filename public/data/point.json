@@ -1,0 +1,1696 @@
+{
+ "type": "FeatureCollection",
+ "name": "point_fasilitas_pejalan_kaki",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4205117,
+     0.5694717
+    ]
+   },
+   "properties": {
+    "id": 1,
+    "nama": "Ht makam",
+    "nama_asli": "Ht makam",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K1",
+    "nama_kawasan": "Kawasan Rumbai (sekitar PCR)",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Halte sederhana, atap dan bangku beton ada",
+    "waktu_survei": "2026-09-29T13:43:18+07:00",
+    "foto": [
+     "foto/p01-ht-makam.jpg"
+    ],
+    "foto_asli": [
+     "Tanda tempat 1.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 2,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.425435,
+     0.5691117
+    ]
+   },
+   "properties": {
+    "id": 2,
+    "nama": "Tr pcr",
+    "nama_asli": "Tr pcr",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K1",
+    "nama_kawasan": "Kawasan Rumbai (sekitar PCR)",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Paving rapi, terpisah dari jalan oleh kanstin dan jalur hijau",
+    "waktu_survei": "2026-09-29T13:48:06+07:00",
+    "foto": [
+     "foto/p02-tr-pcr.jpg",
+     "foto/p02-tr-pcr-2.jpg"
+    ],
+    "foto_asli": [
+     "pcr.jpg",
+     "pcr (1).jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 3,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4483133,
+     0.5603983
+    ]
+   },
+   "properties": {
+    "id": 3,
+    "nama": "Zc Kemensos",
+    "nama_asli": "Zc Kemensos",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K2",
+    "nama_kawasan": "Kawasan Simpang Sembilang",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas, ada rambu penyeberangan",
+    "waktu_survei": "2026-09-29T14:08:33+07:00",
+    "foto": [
+     "foto/p03-zc-kemensos.jpg"
+    ],
+    "foto_asli": [
+     "Kemensos.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 4,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4496683,
+     0.56008
+    ]
+   },
+   "properties": {
+    "id": 4,
+    "nama": "Simpang 4 sembilang 2",
+    "nama_asli": "Simpang 4 sembilang 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "verifikasi foto survei",
+    "kode_kawasan": "K2",
+    "nama_kawasan": "Kawasan Simpang Sembilang",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka hampir hilang",
+    "waktu_survei": "2026-09-29T14:11:06+07:00",
+    "foto": [
+     "foto/p04-simpang-4-sembilang-2.jpg"
+    ],
+    "foto_asli": [
+     "Simpang 4 sembilang.jpg"
+    ],
+    "catatan": "Kategori dari foto: zebra cross di Simpang 4 Sembilang"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 5,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4496383,
+     0.560255
+    ]
+   },
+   "properties": {
+    "id": 5,
+    "nama": "Simpang 4 sembilang 1",
+    "nama_asli": "Simpang 4 sembilang 1",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "verifikasi foto survei",
+    "kode_kawasan": "K2",
+    "nama_kawasan": "Kawasan Simpang Sembilang",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka hampir hilang",
+    "waktu_survei": "2026-09-29T14:12:37+07:00",
+    "foto": [
+     "foto/p05-simpang-4-sembilang-1.jpg"
+    ],
+    "foto_asli": [
+     "Simpang 4 sembilang 1.jpg"
+    ],
+    "catatan": "Kategori dari foto: zebra cross di Simpang 4 Sembilang"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 6,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4498967,
+     0.5594833
+    ]
+   },
+   "properties": {
+    "id": 6,
+    "nama": "Masjid istiqamah",
+    "nama_asli": "Masjid istiqamah",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "verifikasi foto survei",
+    "kode_kawasan": "K2",
+    "nama_kawasan": "Kawasan Simpang Sembilang",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka hampir hilang",
+    "waktu_survei": "2026-09-29T14:14:33+07:00",
+    "foto": [
+     "foto/p06-masjid-istiqamah.jpg"
+    ],
+    "foto_asli": [
+     "Masjid istiqamah.jpg"
+    ],
+    "catatan": "Kategori dari foto: zebra cross depan Masjid Istiqamah"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.45008,
+     0.5585383
+    ]
+   },
+   "properties": {
+    "id": 7,
+    "nama": "Sudirman ke jembatan letton baru",
+    "nama_asli": "Sudirman ke jembatan letton baru",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "verifikasi foto survei",
+    "kode_kawasan": "K2",
+    "nama_kawasan": "Kawasan Simpang Sembilang",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka pudar",
+    "waktu_survei": "2026-09-29T14:16:03+07:00",
+    "foto": [
+     "foto/p07-sudirman-ke-jembatan-letton-baru.jpg"
+    ],
+    "foto_asli": [
+     "Sudirman ke jembatan letton 4.jpg"
+    ],
+    "catatan": "Kategori dari foto: zebra cross ruas menuju jembatan"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 8,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44777,
+     0.531975
+    ]
+   },
+   "properties": {
+    "id": 8,
+    "nama": "Halte mp",
+    "nama_asli": "Halte mp",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Halte permanen beratap dengan pagar",
+    "waktu_survei": "2026-09-29T14:22:10+07:00",
+    "foto": [
+     "foto/p08-halte-mp.jpg"
+    ],
+    "foto_asli": [
+     "Halte mp.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 9,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44776,
+     0.53193
+    ]
+   },
+   "properties": {
+    "id": 9,
+    "nama": "Trotoal mp",
+    "nama_asli": "Trotoal mp",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Ada ubin pemandu, tetapi ubin retak dan berlubang",
+    "waktu_survei": "2026-09-29T14:23:13+07:00",
+    "foto": [
+     "foto/p09-trotoal-mp.jpg"
+    ],
+    "foto_asli": [
+     "Trotoal mp.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 10,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476917,
+     0.528525
+    ]
+   },
+   "properties": {
+    "id": 10,
+    "nama": "Jembatan penyebrangan rameyana",
+    "nama_asli": "Jembatan penyebrangan rameyana",
+    "kategori": "Jembatan penyeberangan",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "JPO beratap dan berfungsi",
+    "waktu_survei": "2026-09-29T14:26:46+07:00",
+    "foto": [
+     "foto/p10-jembatan-penyebrangan-rameyana.jpg"
+    ],
+    "foto_asli": [
+     "Jembatan penyebrangan rameyana.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44763,
+     0.5242317
+    ]
+   },
+   "properties": {
+    "id": 11,
+    "nama": "Halte depan telkom",
+    "nama_asli": "Halte depan telkom",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Halte beratap dengan bangku, trotoar lebar",
+    "waktu_survei": "2026-09-29T14:31:46+07:00",
+    "foto": [
+     "foto/p11-halte-depan-telkom.jpg"
+    ],
+    "foto_asli": [
+     "Halte merah.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 12,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476483,
+     0.5241617
+    ]
+   },
+   "properties": {
+    "id": 12,
+    "nama": "Trotoar depan bumi putra",
+    "nama_asli": "Trotoar depan bumi putra",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Permukaan rusak dan dipakai parkir motor",
+    "waktu_survei": "2026-09-29T14:33:05+07:00",
+    "foto": [
+     "foto/p12-trotoar-depan-bumi-putra.jpg"
+    ],
+    "foto_asli": [
+     "Trotoar depan bumi putra.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 13,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476283,
+     0.52187
+    ]
+   },
+   "properties": {
+    "id": 13,
+    "nama": "Halte kantor pos indo",
+    "nama_asli": "Halte kantor pos indo",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Halte ada, trotoar di depannya retak",
+    "waktu_survei": "2026-09-29T14:35:24+07:00",
+    "foto": [
+     "foto/p13-halte-kantor-pos-indo.jpg"
+    ],
+    "foto_asli": [
+     "Halte kantor pos indo.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 14,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44759,
+     0.5216467
+    ]
+   },
+   "properties": {
+    "id": 14,
+    "nama": "Zebra cross depan kntor pos",
+    "nama_asli": "Zebra cross depan kntor pos",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Marka sebagian pudar",
+    "waktu_survei": "2026-09-29T14:36:28+07:00",
+    "foto": [
+     "foto/p14-zebra-cross-depan-kntor-pos.jpg"
+    ],
+    "foto_asli": [
+     "Zebra cross depan kntor pos.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 15,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476267,
+     0.5211917
+    ]
+   },
+   "properties": {
+    "id": 15,
+    "nama": "Trotoar Kantor wilayah kementerian hukum",
+    "nama_asli": "Trotoar Kantor wilayah kementerian hukum",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Trotoar rapi dengan jalur hijau",
+    "waktu_survei": "2026-09-29T14:37:49+07:00",
+    "foto": [
+     "foto/p15-trotoar-kantor-wilayah-kementerian-hukum.jpg"
+    ],
+    "foto_asli": [
+     "Trotoar Kantor wilayah kementerian hukum.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 16,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44762,
+     0.520845
+    ]
+   },
+   "properties": {
+    "id": 16,
+    "nama": "Zebra cross kemenkum",
+    "nama_asli": "Zebra cross kemenkum",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka pudar dan aspal rusak",
+    "waktu_survei": "2026-09-29T14:38:58+07:00",
+    "foto": [
+     "foto/p16-zebra-cross-kemenkum.jpg"
+    ],
+    "foto_asli": [
+     "Zebra cross kemenkum.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 17,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476217,
+     0.52037
+    ]
+   },
+   "properties": {
+    "id": 17,
+    "nama": "Trotoar sudirman",
+    "nama_asli": "Trotoar sudirman",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Ada ubin pemandu dan bangku, tetapi ada pohon di tengah jalur",
+    "waktu_survei": "2026-09-29T14:40:04+07:00",
+    "foto": [
+     "foto/p17-trotoar-sudirman.jpg"
+    ],
+    "foto_asli": [
+     "Trotoar .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 18,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476017,
+     0.5172183
+    ]
+   },
+   "properties": {
+    "id": 18,
+    "nama": "Trotoar kejaksaan tinggi riau",
+    "nama_asli": "Trotoar kejaksaan tinggi riau",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Trotoar lebar dengan ubin pemandu",
+    "waktu_survei": "2026-09-29T14:41:46+07:00",
+    "foto": [
+     "foto/p18-trotoar-kejaksaan-tinggi-riau.jpg"
+    ],
+    "foto_asli": [
+     "Trotoar kejaksaan tinggi riau.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 19,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4475817,
+     0.51736
+    ]
+   },
+   "properties": {
+    "id": 19,
+    "nama": "Zb kejaksaan tinggi riau 1",
+    "nama_asli": "Zb kejaksaan tinggi riau 1",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T14:42:36+07:00",
+    "foto": [
+     "foto/p19-zb-kejaksaan-tinggi-riau-1.jpg"
+    ],
+    "foto_asli": [
+     "Zb kejaksaan tinggi riau.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 20,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4477433,
+     0.517545
+    ]
+   },
+   "properties": {
+    "id": 20,
+    "nama": "Zb kejaksaan tinggi 2",
+    "nama_asli": "Zb kejaksaan tinggi 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T14:43:45+07:00",
+    "foto": [
+     "foto/p20-zb-kejaksaan-tinggi-2.jpg"
+    ],
+    "foto_asli": [
+     "Zb kejaksaan tinggi 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 21,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4477433,
+     0.5177133
+    ]
+   },
+   "properties": {
+    "id": 21,
+    "nama": "Zb rumah sakit Bhayangkara",
+    "nama_asli": "Zb rumah sakit Bhayangkara",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T14:45:16+07:00",
+    "foto": [
+     "foto/p21-zb-rumah-sakit-bhayangkara.jpg"
+    ],
+    "foto_asli": [
+     "Zb rumah sakit Bhayangkara .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 22,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4477367,
+     0.5178533
+    ]
+   },
+   "properties": {
+    "id": 22,
+    "nama": "Trotoar rm bhayangkara",
+    "nama_asli": "Trotoar rm bhayangkara",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Trotoar lebar dengan ubin pemandu dan bangku",
+    "waktu_survei": "2026-09-29T14:46:08+07:00",
+    "foto": [
+     "foto/p22-trotoar-rm-bhayangkara.jpg"
+    ],
+    "foto_asli": [
+     "Trotoar rm bhayangkara .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 23,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476425,
+     0.5179694
+    ]
+   },
+   "properties": {
+    "id": 23,
+    "nama": "Zb rm bhayangkara 2",
+    "nama_asli": "Zb rm bhayangkara 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas, ada lampu lalu lintas",
+    "waktu_survei": "2026-09-29T14:46:49+07:00",
+    "foto": [
+     "foto/p23-zb-rm-bhayangkara-2.jpg"
+    ],
+    "foto_asli": [
+     "Zb rm bhayangkara 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 24,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4476567,
+     0.5141267
+    ]
+   },
+   "properties": {
+    "id": 24,
+    "nama": "Halte Smartfren",
+    "nama_asli": "Halte Smartfren",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K3",
+    "nama_kawasan": "Koridor Jalan Jenderal Sudirman",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Halte beratap dengan ubin pemandu",
+    "waktu_survei": "2026-09-29T14:50:55+07:00",
+    "foto": [
+     "foto/p24-halte-smartfren.jpg"
+    ],
+    "foto_asli": [
+     "Halte Smartfren .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 25,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4480217,
+     0.51344
+    ]
+   },
+   "properties": {
+    "id": 25,
+    "nama": "Zc taman kota",
+    "nama_asli": "Zc taman kota",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T14:52:39+07:00",
+    "foto": [
+     "foto/p25-zc-taman-kota.jpg"
+    ],
+    "foto_asli": [
+     "Zc taman kota.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 26,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4487033,
+     0.5136517
+    ]
+   },
+   "properties": {
+    "id": 26,
+    "nama": "Zc putri kaca mayang",
+    "nama_asli": "Zc putri kaca mayang",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T14:53:39+07:00",
+    "foto": [
+     "foto/p26-zc-putri-kaca-mayang.jpg"
+    ],
+    "foto_asli": [
+     "Zc putri kaca mayang.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 27,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4493033,
+     0.5132567
+    ]
+   },
+   "properties": {
+    "id": 27,
+    "nama": "Zc dekat kaca mayang",
+    "nama_asli": "Zc dekat kaca mayang",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka hampir hilang",
+    "waktu_survei": "2026-09-29T14:54:53+07:00",
+    "foto": [
+     "foto/p27-zc-dekat-kaca-mayang.jpg"
+    ],
+    "foto_asli": [
+     "Zc dekat kaca mayang.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 28,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4514667,
+     0.5103933
+    ]
+   },
+   "properties": {
+    "id": 28,
+    "nama": "Zc dekat kuburan",
+    "nama_asli": "Zc dekat kuburan",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka hampir hilang",
+    "waktu_survei": "2026-09-29T14:57:06+07:00",
+    "foto": [
+     "foto/p28-zc-dekat-kuburan.jpg"
+    ],
+    "foto_asli": [
+     "Zc dekat kuburan .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 29,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4520517,
+     0.5110633
+    ]
+   },
+   "properties": {
+    "id": 29,
+    "nama": "Zc man 2",
+    "nama_asli": "Zc man 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Marka mulai pudar",
+    "waktu_survei": "2026-09-29T14:58:37+07:00",
+    "foto": [
+     "foto/p29-zc-man-2.jpg"
+    ],
+    "foto_asli": [
+     "Zc .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 30,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4520633,
+     0.5110917
+    ]
+   },
+   "properties": {
+    "id": 30,
+    "nama": "Trotoar depan man2",
+    "nama_asli": "Trotoar depan man2",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Trotoar beton, ada pohon di jalur",
+    "waktu_survei": "2026-09-29T14:59:31+07:00",
+    "foto": [
+     "foto/p30-trotoar-depan-man2.jpg"
+    ],
+    "foto_asli": [
+     "3_Tanda tempat 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 31,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.452255,
+     0.5112617
+    ]
+   },
+   "properties": {
+    "id": 31,
+    "nama": "Halte man 2",
+    "nama_asli": "Halte man 2",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Halte beratap, banyak coretan",
+    "waktu_survei": "2026-09-29T15:00:40+07:00",
+    "foto": [
+     "foto/p31-halte-man-2.jpg"
+    ],
+    "foto_asli": [
+     "Tanda tempat 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 32,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.452265,
+     0.5115633
+    ]
+   },
+   "properties": {
+    "id": 32,
+    "nama": "Zc man 2 kanan",
+    "nama_asli": "Zc man 2 kanan",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Foto hanya memperlihatkan trotoar di sekitar penyeberangan",
+    "waktu_survei": "2026-09-29T15:01:30+07:00",
+    "foto": [
+     "foto/p32-zc-man-2-kanan.jpg"
+    ],
+    "foto_asli": [
+     "6_Tanda tempat 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 33,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4521633,
+     0.5156583
+    ]
+   },
+   "properties": {
+    "id": 33,
+    "nama": "Zc aryaduta",
+    "nama_asli": "Zc aryaduta",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Satu sisi marka jelas, sisi lain pudar",
+    "waktu_survei": "2026-09-29T15:05:41+07:00",
+    "foto": [
+     "foto/p33-zc-aryaduta.jpg",
+     "foto/p33-zc-aryaduta-2.jpg",
+     "foto/p33-zc-aryaduta-3.jpg"
+    ],
+    "foto_asli": [
+     "4_Tanda tempat 2.jpg",
+     "Tanda tempat 2 (1).jpg",
+     "Tanda tempat 2 (2).jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 34,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4522067,
+     0.5158067
+    ]
+   },
+   "properties": {
+    "id": 34,
+    "nama": "Trotoar arya",
+    "nama_asli": "Trotoar arya",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Trotoar beton masih bisa dilalui, tetapi tepi kanstin rusak",
+    "waktu_survei": "2026-09-29T15:07:54+07:00",
+    "foto": [
+     "foto/p34-trotoar-arya.jpg"
+    ],
+    "foto_asli": [
+     "2_Tanda tempat 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 35,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4522433,
+     0.5172617
+    ]
+   },
+   "properties": {
+    "id": 35,
+    "nama": "Zc LP merah",
+    "nama_asli": "Zc LP merah",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas, ada lampu lalu lintas",
+    "waktu_survei": "2026-09-29T15:09:01+07:00",
+    "foto": [
+     "foto/p35-zc-lp-merah.jpg"
+    ],
+    "foto_asli": [
+     "5_Tanda tempat 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 36,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.452165,
+     0.5175017
+    ]
+   },
+   "properties": {
+    "id": 36,
+    "nama": "Zc patung",
+    "nama_asli": "Zc patung",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas, ada lampu lalu lintas",
+    "waktu_survei": "2026-09-29T15:10:01+07:00",
+    "foto": [
+     "foto/p36-zc-patung.jpg"
+    ],
+    "foto_asli": [
+     "Zc patung.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 37,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4523017,
+     0.517845
+    ]
+   },
+   "properties": {
+    "id": 37,
+    "nama": "Zc patung 2",
+    "nama_asli": "Zc patung 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T15:11:29+07:00",
+    "foto": [
+     "foto/p37-zc-patung-2.jpg"
+    ],
+    "foto_asli": [
+     "7_Tanda tempat 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 38,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4523017,
+     0.5180117
+    ]
+   },
+   "properties": {
+    "id": 38,
+    "nama": "Tanda tempat 2",
+    "nama_asli": "Tanda tempat 2",
+    "kategori": "Trotoar",
+    "sumber_kategori": "verifikasi foto survei",
+    "kode_kawasan": "K4",
+    "nama_kawasan": "Kawasan Putri Kaca Mayang dan MAN 2",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Trotoar paving, ada pohon di tengah jalur",
+    "waktu_survei": "2026-09-29T15:12:02+07:00",
+    "foto": [
+     "foto/p38-tanda-tempat-2.jpg"
+    ],
+    "foto_asli": [
+     "1_Tanda tempat 2.jpg"
+    ],
+    "catatan": "Kategori dari foto: trotoar dekat Patung Zapin"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 39,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4524717,
+     0.5232983
+    ]
+   },
+   "properties": {
+    "id": 39,
+    "nama": "Zc RS ay 1",
+    "nama_asli": "Zc RS ay",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka pudar dan terhalang mobil parkir",
+    "waktu_survei": "2026-09-29T15:13:53+07:00",
+    "foto": [
+     "foto/p39-zc-rs-ay-1.jpg"
+    ],
+    "foto_asli": [
+     "Zc RS ay.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 40,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4528233,
+     0.5255417
+    ]
+   },
+   "properties": {
+    "id": 40,
+    "nama": "Tr masjid agung",
+    "nama_asli": "Tr masjid agung",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Ada lampu dan bangku, tetapi paving rusak",
+    "waktu_survei": "2026-09-29T15:16:53+07:00",
+    "foto": [
+     "foto/p40-tr-masjid-agung.jpg"
+    ],
+    "foto_asli": [
+     "Tr masjid agung.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 41,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4514983,
+     0.5253333
+    ]
+   },
+   "properties": {
+    "id": 41,
+    "nama": "Zc RS ay 2",
+    "nama_asli": "Zc RS ay",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas, ada pedagang di dekatnya",
+    "waktu_survei": "2026-09-29T15:18:06+07:00",
+    "foto": [
+     "foto/p41-zc-rs-ay-2.jpg"
+    ],
+    "foto_asli": [
+     "1_Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 42,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4510283,
+     0.5253367
+    ]
+   },
+   "properties": {
+    "id": 42,
+    "nama": "HT mj agung 1",
+    "nama_asli": "HT mj agung 1",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Halte beratap, banyak coretan",
+    "waktu_survei": "2026-09-29T15:19:36+07:00",
+    "foto": [
+     "foto/p42-ht-mj-agung-1.jpg",
+     "foto/p42-ht-mj-agung-1-2.jpg"
+    ],
+    "foto_asli": [
+     "HT mj agung.jpg",
+     "HT mj agung 1.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 43,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.45096,
+     0.5252633
+    ]
+   },
+   "properties": {
+    "id": 43,
+    "nama": "HT RSUD ay",
+    "nama_asli": "HT RSUD ay",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Halte beratap, kurang terawat",
+    "waktu_survei": "2026-09-29T15:20:36+07:00",
+    "foto": [
+     "foto/p43-ht-rsud-ay.jpg"
+    ],
+    "foto_asli": [
+     "HT RSUD ay.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 44,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4500583,
+     0.5267783
+    ]
+   },
+   "properties": {
+    "id": 44,
+    "nama": "HT sdit bpmaa",
+    "nama_asli": "HT sdit bpmaa",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Halte beratap, kurang terawat",
+    "waktu_survei": "2026-09-29T15:23:28+07:00",
+    "foto": [
+     "foto/p44-ht-sdit-bpmaa.jpg"
+    ],
+    "foto_asli": [
+     "HT sdit bpmaa.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 45,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4501,
+     0.52661
+    ]
+   },
+   "properties": {
+    "id": 45,
+    "nama": "Zc sdit bpma",
+    "nama_asli": "Zc sdit bpma",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T15:24:02+07:00",
+    "foto": [
+     "foto/p45-zc-sdit-bpma.jpg"
+    ],
+    "foto_asli": [
+     "Zc sdit bpma.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 46,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4500867,
+     0.52742
+    ]
+   },
+   "properties": {
+    "id": 46,
+    "nama": "Zc sdit bpmaa 2",
+    "nama_asli": "Zc sdit bpmaa 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T15:25:24+07:00",
+    "foto": [
+     "foto/p46-zc-sdit-bpmaa-2.jpg"
+    ],
+    "foto_asli": [
+     "Zc sdit bpmaa 2.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 47,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4501517,
+     0.5272983
+    ]
+   },
+   "properties": {
+    "id": 47,
+    "nama": "Tr sdit bpmaa",
+    "nama_asli": "Tr sdit bpmaa",
+    "kategori": "Trotoar",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Trotoar rusak dengan lubang saluran terbuka",
+    "waktu_survei": "2026-09-29T15:26:02+07:00",
+    "foto": [
+     "foto/p47-tr-sdit-bpmaa.jpg",
+     "foto/p47-tr-sdit-bpmaa-2.jpg"
+    ],
+    "foto_asli": [
+     "Tr sdit bpmaa (1).jpg",
+     "Tr sdit bpmaa.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 48,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4566133,
+     0.5282683
+    ]
+   },
+   "properties": {
+    "id": 48,
+    "nama": "Zc simpang 4",
+    "nama_asli": "Zc simpang 4",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka pudar",
+    "waktu_survei": "2026-09-29T15:33:09+07:00",
+    "foto": [
+     "foto/p48-zc-simpang-4.jpg"
+    ],
+    "foto_asli": [
+     "2_Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 49,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4565417,
+     0.5282083
+    ]
+   },
+   "properties": {
+    "id": 49,
+    "nama": "Zc simpang 4 2",
+    "nama_asli": "Zc simpang 4 2",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka pudar dan terhalang barrier",
+    "waktu_survei": "2026-09-29T15:33:36+07:00",
+    "foto": [
+     "foto/p49-zc-simpang-4-2.jpg"
+    ],
+    "foto_asli": [
+     "3_Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 50,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4563433,
+     0.5282317
+    ]
+   },
+   "properties": {
+    "id": 50,
+    "nama": "Zc simpang 4 3",
+    "nama_asli": "Zc simpang 4 3",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka hampir hilang",
+    "waktu_survei": "2026-09-29T15:34:24+07:00",
+    "foto": [
+     "foto/p50-zc-simpang-4-3.jpg"
+    ],
+    "foto_asli": [
+     "4_Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 51,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4537567,
+     0.5268517
+    ]
+   },
+   "properties": {
+    "id": 51,
+    "nama": "HT SPM 5",
+    "nama_asli": "HT SPM 5",
+    "kategori": "Halte",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Halte beratap di trotoar paving",
+    "waktu_survei": "2026-09-29T15:36:36+07:00",
+    "foto": [
+     "foto/p51-ht-spm-5.jpg"
+    ],
+    "foto_asli": [
+     "HT SPM 5.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 52,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4537483,
+     0.5269033
+    ]
+   },
+   "properties": {
+    "id": 52,
+    "nama": "Zc spmn 5",
+    "nama_asli": "Zc spmn 5",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T15:37:07+07:00",
+    "foto": [
+     "foto/p52-zc-spmn-5.jpg"
+    ],
+    "foto_asli": [
+     "Zc spmn 5 .jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 53,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4537483,
+     0.526475
+    ]
+   },
+   "properties": {
+    "id": 53,
+    "nama": "Zc SMPN 1",
+    "nama_asli": "Zc SMPN 1",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K5",
+    "nama_kawasan": "Kawasan Masjid Agung dan RSUD",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Marka terlihat sebagian",
+    "waktu_survei": "2026-09-29T15:39:25+07:00",
+    "foto": [
+     "foto/p53-zc-smpn-1.jpg"
+    ],
+    "foto_asli": [
+     "6_Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 54,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4454714,
+     0.570104
+    ]
+   },
+   "properties": {
+    "id": 54,
+    "nama": "Zc dakwah",
+    "nama_asli": "Zc dakwah",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K1",
+    "nama_kawasan": "Kawasan Rumbai (sekitar PCR)",
+    "kondisi": "Baik",
+    "keterangan_kondisi": "Marka jelas",
+    "waktu_survei": "2026-09-29T16:31:29+07:00",
+    "foto": [
+     "foto/p54-zc-dakwah.jpg"
+    ],
+    "foto_asli": [
+     "Zc dakwah.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 55,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.432435,
+     0.5691667
+    ]
+   },
+   "properties": {
+    "id": 55,
+    "nama": "Zc ppg",
+    "nama_asli": "Zc ppg",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K1",
+    "nama_kawasan": "Kawasan Rumbai (sekitar PCR)",
+    "kondisi": "Cukup",
+    "keterangan_kondisi": "Marka mulai pudar",
+    "waktu_survei": "2026-09-29T16:34:28+07:00",
+    "foto": [
+     "foto/p55-zc-ppg.jpg"
+    ],
+    "foto_asli": [
+     "Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 56,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.4301433,
+     0.5691917
+    ]
+   },
+   "properties": {
+    "id": 56,
+    "nama": "Zc simpang 4 rumbai",
+    "nama_asli": "Zc simpang 4 rumbai",
+    "kategori": "Zebra cross",
+    "sumber_kategori": "awalan nama titik",
+    "kode_kawasan": "K1",
+    "nama_kawasan": "Kawasan Rumbai (sekitar PCR)",
+    "kondisi": "Buruk",
+    "keterangan_kondisi": "Marka sangat pudar",
+    "waktu_survei": "2026-09-29T16:35:45+07:00",
+    "foto": [
+     "foto/p56-zc-simpang-4-rumbai.jpg"
+    ],
+    "foto_asli": [
+     "5_Tanda tempat 3.jpg"
+    ],
+    "catatan": ""
+   }
+  }
+ ]
+}
